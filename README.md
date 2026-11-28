@@ -26,7 +26,9 @@ When shopping online for certain products, it's easy for consumers to feel overw
 
 ## How It Works
 
+The application utilizes Java Swing in order to construct the GUI, which allows users to enter multiple product URLS, specify their budget, and select their minimum product rating. After the user enters their given preferences and clicks the "compare" button, the application will send HTTP requests to the CartScout API in order to look through the link and retrieve the necessary product information. With the returned JSON data, the Gson library processes the information and stores the info as product objects in an arraylist. In the end, the arrayList then ranked utilizing a productranking function and is displayed accordingly in the results area. Below is a system diagram of the following program: 
 
+![System Diagram](System Diagram.png)
 
 ## Tech Stack
 
@@ -34,19 +36,9 @@ When shopping online for certain products, it's easy for consumers to feel overw
 - **Libraries:** Java Swing, Java ArrayLists, Java HttpClient, JsonObject, and Gson
 - **External tools:** CartScout API
 
-## Setup
-
-Step-by-step: how does someone who just cloned your repo get it
-running?
+## Setup and Usage
 
 
-## Usage
-
-How to actually run the thing, with examples.
-
-```bash
-./backup.sh ~/Documents
-```
 
 ## Roadmap
 
