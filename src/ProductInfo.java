@@ -12,6 +12,12 @@ public class ProductInfo {
         // "CARTSCOUT_API_KEY" is declared as an environment variable to prevent the API key from being displayed on GitHub
         String apiKey = System.getenv("CARTSCOUT_API_KEY");
 
+        /**
+         * Ran into prior bugs when trying to retrieve information utilizing only Gson, so utilized JsonObjects instead.
+         * This will help me extract data and store them into individual variables, which help me store them as products
+         * more easily. This will be showcased more thoroughly in the Main.java file.
+         */
+
         JsonObject body = new JsonObject();
         body.addProperty("url", url);
 
@@ -28,6 +34,7 @@ public class ProductInfo {
 
             return response.body();
 
+        // Error handling here in case there are problems with the API or too many requests being processed at once
         } catch (IOException e) {
             IO.println("Failed to connect to the CartScout API");
         } catch (InterruptedException e) {
