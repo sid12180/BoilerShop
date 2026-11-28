@@ -38,6 +38,12 @@ public class Main {
             frame.setLayout(new GridLayout(6,1));
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
+            /**
+             * Overall, I split up the java swing interface into three main panels where each would have their own
+             * text areas, fields, and buttons. Splitting them into different panels helped make the application more
+             * organized rather than condensing all of them into one singular panel.
+             */
+
             JPanel productInput = new JPanel(new FlowLayout());
             productInput.setBackground(background);
 
@@ -129,13 +135,15 @@ public class Main {
             buttons.add(clearButton);
 
             urlField.addActionListener(e -> {
-                if (urlField.getText().startsWith("https://")) {
-                    urls.add(urlField.getText());
-                    urlLinks.append(urlField.getText() + "\n");
-                    urlField.setText("");
+                if (!urlField.getText().startsWith("https://")) {
+                    urlField.setText("Invalid Product URL.");
+                } else if (urls.contains(urlField.getText())) {
+                    urlField.setText("Product Already Added.");
                 } else {
-                    urlField.setText("Invalid Product URL");
-                }
+                    urls.add(urlField.getText());
+                    urlLinks.append(urlField.getText());
+                    urlField.setText("");
+                } 
             });
 
             clearButton.addActionListener(e -> {
@@ -168,6 +176,11 @@ public class Main {
                     products.clear();
                     results.setText("");
 
+                    /**
+                     * Ran into prior bugs when attempting to retrieve data through Gson, so I decided to retrieve the
+                     * data and store the values into their separate variables, which would help me add the products
+                     * more easily.
+                     */
                     for (String url : urls) {
                         String json = info.retrieveProduct(url);
 
@@ -194,6 +207,7 @@ public class Main {
                             results.append(product.getName() + "\n\n");
                         }
                     }
+                // More error handling here in case the user attempted to put invalid budgets or ratings
                 } catch (NumberFormatException ex) {
                     results.setText("Invalid Budget or rating");
                 }

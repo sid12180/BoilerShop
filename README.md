@@ -26,16 +26,12 @@ When shopping online for certain products, it's easy for consumers to feel overw
 
 ## How It Works
 
-A paragraph or a few bullets explaining what the software does at a
-high level. If you have a diagram, embed it here:
 
-![System diagram](<img width="854" height="903" alt="System Diagram" src="https://github.com/user-attachments/assets/5568ae63-539b-44e3-9924-c9b0097ab88b" />
-)
 
 ## Tech Stack
 
 - **Language:** Java
-- **Libraries:** Java Swing, Java ArrayLists, Java HttpClient, and Gson
+- **Libraries:** Java Swing, Java ArrayLists, Java HttpClient, JsonObject, and Gson
 - **External tools:** CartScout API
 
 ## Setup
@@ -43,11 +39,6 @@ high level. If you have a diagram, embed it here:
 Step-by-step: how does someone who just cloned your repo get it
 running?
 
-```bash
-git clone https://github.com/you/your-project
-cd your-project
-./install.sh   # or whatever
-```
 
 ## Usage
 
@@ -59,12 +50,7 @@ How to actually run the thing, with examples.
 
 ## Roadmap
 
-Features you haven't built yet but plan to (pull these from your
-"Schedule" quadrant in the Eisenhower Matrix).
 
-- [ ] Desktop notifications
-- [ ] Multi-directory support
 
 ## Author
 
-Your name, a link to your GitHub.
