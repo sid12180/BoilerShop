@@ -137,9 +137,7 @@ public class Main {
                     urls.add(urlField.getText());
                     urlLinks.append(urlField.getText());
                     urlField.setText("");
-                } else {
-                    urlField.setText("Invalid Product URL");
-                }
+                } 
             });
 
             clearButton.addActionListener(e -> {
