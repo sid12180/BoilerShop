@@ -129,10 +129,12 @@ public class Main {
             buttons.add(clearButton);
 
             urlField.addActionListener(e -> {
-                if (!urlField.getText().isEmpty()) {
+                if (urlField.getText().startsWith("https://")) {
                     urls.add(urlField.getText());
                     urlLinks.append(urlField.getText() + "\n");
                     urlField.setText("");
+                } else {
+                    urlField.setText("Invalid Product URL");
                 }
             });
 
