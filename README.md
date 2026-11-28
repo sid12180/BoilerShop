@@ -30,8 +30,6 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
 
 ![BoilerShop SystemDiagram](System <img width="854" height="903" alt="System Diagram" src="https://github.com/user-attachments/assets/c72f1346-cab3-4ddb-979c-7b4931985cc1" />
 
-Diagram.png)
-
 ## Tech Stack
 
 - **Language:** Java
