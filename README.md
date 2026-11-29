@@ -82,11 +82,15 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
 
 The clear button is also available in case the user needs to reset the application and begin a new comparison
 
-Here are some example outputs of the program running: 
+Here is an example of the program running and its corresponding output: 
 
 <img width="1512" height="906" alt="Screenshot 2026-11-28 at 7 49 03 PM" src="https://github.com/user-attachments/assets/c1d15f95-2440-48a6-bda7-d3a5c2f9a92f" />
 
+For context, the program accepted three different amazon links of different painting products and picked the one that fit in the budget of the user preference + minimum rating.
+
 ## Roadmap
+
+- [ ] test
 
 
 
