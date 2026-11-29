@@ -100,7 +100,7 @@ For context, the program accepted three different amazon links of different pain
 - [X] Develop ranking algorithm in order to sort through the products and give back the best possible option based on chosen preferences from the user
 - [X] Develop the Java Swing interface through repeated testing within the IntelliJ terminal
 - [X] Add functionality to each of the buttons within the interface, including "enter" keys from the urlField
-- [X] Include added functionality that prevents duplicate product links (Implemented Schedule Feature)
+- [X] Include added functionality that prevents duplicate and invalid product links (Implemented Schedule Feature)
 - [ ] Provide written explanations for why a certain product was chosen
 - [ ] Enhance the program to scour through the internet to look for URL links itself rather than user-provided links
 - [ ] Build off the previous goal to add more preferences, such as specific brand, product, and site.      
