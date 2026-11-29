@@ -102,3 +102,4 @@ For context, the program accepted three different amazon links of different pain
 
 ## Author
 
+Siddharth Doupaty, https://github.com/sid12180
