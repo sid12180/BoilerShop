@@ -48,9 +48,9 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
 2. In order to clone the repository: 
   - Copy the GitHub repository URL
   - Open Intellij IDEA
-  - Select Get from VCS or Clone Repository
-  - Paste the repository URL in the area
-  - Select a location/folder to store the project and click "Clone". 
+  - Select Clone Repository
+  - Paste the repository URL in the area and make sure version control is "Git"
+  - Select a location/folder to store the project and click "Clone".
 
 3. Configure the JDK
   - Navigate to file -> Project Structure
@@ -58,7 +58,7 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
   - Set the Project SDK to Java 26 (This ensures you have the updated version)
   - Click Apply, then OK.
 
-4. Install Gson
+4. Install Gson (if it isn't already there)
   - Navigate to File -> Project Structure -> Libraries
   - Click the + button and select From Maven
   - Enter the following dependency: 
@@ -66,10 +66,15 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
   - Add the library to the project and click Apply, then OK.
 
 5. Configure an API Key
-  - Create an account on RapidAPI
+  - Create or login into an account through GitHub on RapidAPI through this link: [CartScout API] (https://rapidapi.com/veselinveselinov06/api/cartscout-api)
   - Locate the CartScout API and subscribe to the free plan(so you don't pay for anything)
-  - Copy the RapidAPI key
-  - In IntelliJ, navigate to Run -> Edit Configurations
+  - Now, once you have the free subscription, head over to your workspace and you should see the CartScout API at the bottom.
+  - Once you click on CartScout API, head over to extract_product_api_v1 endpoint. Then, on the side, you should see four different tabs. Click the tab on the bottom and you should be able to copy and paste the RapidAPI key from there. Here is a screenshot below for some direction: 
+
+  <img width="235" height="748" alt="Screenshot 2026-11-28 at 10 48 37 PM" src="https://github.com/user-attachments/assets/c4138a85-9adb-4250-8f33-46b51e470d3c" />
+  
+  - Then, head back to IntelliJ and navigate to Run -> Edit Configurations
+  - Head to the top left, click Add New Configuration -> Give it a name -> add Main Default package in the main class area
   - Locate the environmental variables section and add the following environment variable: 
     ```CARTSCOUT_API_KEY=YOUR_API_KEY```
   - Make sure to replace YOUR_API_KEY with the actual API key you generated
