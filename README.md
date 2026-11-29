@@ -38,7 +38,49 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
 
 ## Setup and Usage
 
+1. Before running the application, make sure you have the following installed: 
+  - Java Development Kit (JDK 26)
+  - Intellij IDEA
+  - Git
+  - Gson Library
+  - A RapidAPI account with access to the CartScout API(you need to this to run your own API Key)
 
+2. In order to clone the repository: 
+  - Copy the GitHub repository URL
+  - Open Intellij IDEA
+  - Select Get from VCS or Clone Repository
+  - Paste the repository URL in the area
+  - Select a location/folder to store the project and click "Clone". 
+
+3. Configure the JDK
+  - Navigate to file -> Project Structure
+  - Select Project
+  - Set the Project SDK to Java 26 (This ensures you have the updated version)
+  - Click Apply, then OK.
+
+4. Install Gson
+  - Navigate to File -> Project Structure -> Libraries
+  - Click the + button and select From Maven
+  - Enter the following dependency: 
+    ```com.google.code.gson:gson:2.11.0```
+  - Add the library to the project and click Apply, then OK.
+
+5. Configure an API Key
+  - Create an account on RapidAPI
+  - Locate the CartScout API and subscribe to the free plan(so you don't pay for anything)
+  - Copy the RapidAPI key
+  - In IntelliJ, navigate to Run -> Edit Configurations
+  - Locate the environmental variables section and add the following environment variable: 
+    ```CARTSCOUT_API_KEY=YOUR_API_KEY```
+  - Make sure to replace YOUR_API_KEY with the actual API key you generated
+  - Click Apply, then OK
+
+6. Run the Application
+  - Navigate to the Main.java file in Intellij and run the main method
+  - From here, enter product URLs until you have everything, enter preferences, and then click the compare button
+  - After clicking the button, you will eventually view the ranked products in the bottom area.
+
+The clear button is also available in case the user needs to reset the application and begin a new comparison
 
 ## Roadmap
 
