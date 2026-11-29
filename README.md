@@ -93,6 +93,10 @@ Here is an example of the program running and its corresponding output:
 
 For context, the program accepted three different amazon links of different painting products and picked the one that fit in the budget of the user preference + minimum rating.
 
+## Demo
+
+[Video Walkthrough] (https://www.youtube.com/watch?v=NslUFLrIjNE)
+
 ## Roadmap
 
 - [X] Access the CartScout API, retrieve an API key, and develop ProductInfo file by making a function that retrieves info from the product URL links
