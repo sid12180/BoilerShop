@@ -10,7 +10,7 @@ When shopping online for certain products, it's easy for consumers to feel overw
 
 - Users must be able to input multiple product URLs into the application 
 
-- The application must display information about each product, such as prices, ratings, and  descriptions 
+- Provides a simple GUI that allows users to compare products without navigating to multiple websites  
 
 - Users must be able to provide their own preferences for the product they are looking for in order to find the best possible match
 
