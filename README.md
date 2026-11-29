@@ -77,10 +77,14 @@ The application utilizes Java Swing in order to construct the GUI, which allows 
 
 6. Run the Application
   - Navigate to the Main.java file in Intellij and run the main method
-  - From here, enter product URLs until you have everything, enter preferences, and then click the compare button
-  - After clicking the button, you will eventually view the ranked products in the bottom area.
+  - After you run the main method, a window will open where you can enter your product URLs and enter preferences for budget and minimum rating
+  - After, click the "compare" button and you will eventually be able the view the ranked products in the bottom area(you may have to wait a couple seconds before the results show up).
 
 The clear button is also available in case the user needs to reset the application and begin a new comparison
+
+Here are some example outputs of the program running: 
+
+
 
 ## Roadmap
 
